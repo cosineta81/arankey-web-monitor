@@ -1,0 +1,28 @@
+{
+  "checkedAt": "2026-12-25T11:06:50.644Z",
+  "origin": "https://web-arankey.vercel.app",
+  "ok": true,
+  "checks": [
+    {
+      "path": "/",
+      "ok": true,
+      "status": 200,
+      "attempts": 1,
+      "durationMs": 621
+    },
+    {
+      "path": "/healthz",
+      "ok": true,
+      "status": 200,
+      "attempts": 1,
+      "durationMs": 578
+    },
+    {
+      "path": "/api/public/properties",
+      "ok": true,
+      "status": 200,
+      "attempts": 1,
+      "durationMs": 2191
+    }
+  ]
+}
